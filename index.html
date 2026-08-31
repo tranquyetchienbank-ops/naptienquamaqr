@@ -64,22 +64,22 @@ body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#fff8f0;
     <div class="info-icon">🏦</div>
     <div class="info-content">
       <div class="info-label-sm">Ngân hàng</div>
-      <div class="info-value">VIB NGÂN HÀNG QUÂN TCM QUỐC TẾ VIỆT NAM</div>
+      <div class="info-value">VIETINBANK - NGÂN HÀNG TMCP CÔNG THƯƠNG VIỆT NAM</div>
     </div>
   </div>
   <div class="info-item">
     <div class="info-icon">💳</div>
     <div class="info-content">
       <div class="info-label-sm">Số tài khoản</div>
-      <div class="info-value">094764070</div>
+      <div class="info-value">106879985605</div>
     </div>
-    <button class="copy-btn" onclick="copyText('094764070')">Copy</button>
+    <button class="copy-btn" onclick="copyText('106879985605')">Copy</button>
   </div>
   <div class="info-item">
     <div class="info-icon">👤</div>
     <div class="info-content">
       <div class="info-label-sm">Tên người nhận</div>
-      <div class="info-value">NGUYỄN VĂN PHÚC</div>
+      <div class="info-value">TRAN THE TRONG</div>
     </div>
   </div>
   <div class="info-item">
@@ -127,10 +127,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#fff8f0;
   document.getElementById('amountValue').innerText = amountVND;
   document.getElementById('txCode').innerText = txCode;
 
-  // Tạo QR bằng vietqr.io (dùng cùng thông tin)
-  const BANK_ID = 'VIB';
-  const ACCOUNT_NO = '094764070';
-  const ACCOUNT_NAME = 'NGUYỄN VĂN PHÚC';
+  // Tạo QR bằng vietqr.io với thông tin VietinBank
+  const BANK_ID = 'ICB'; // Mã VietinBank
+  const ACCOUNT_NO = '106879985605';
+  const ACCOUNT_NAME = 'TRAN THE TRONG';
   const qrUrl = `https://img.vietqr.io/image/${BANK_ID}-${ACCOUNT_NO}-compact2.png?amount=${amount}&addInfo=${txCode}&accountName=${encodeURIComponent(ACCOUNT_NAME)}`;
 
   const qrImg = document.getElementById('qrImg');
