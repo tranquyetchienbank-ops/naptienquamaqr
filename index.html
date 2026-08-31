@@ -71,15 +71,15 @@ body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#fff8f0;
     <div class="info-icon">💳</div>
     <div class="info-content">
       <div class="info-label-sm">Số tài khoản</div>
-      <div class="info-value">106879985605</div>
+      <div class="info-value">100879848408</div>
     </div>
-    <button class="copy-btn" onclick="copyText('106879985605')">Copy</button>
+    <button class="copy-btn" onclick="copyText('100879848408')">Copy</button>
   </div>
   <div class="info-item">
     <div class="info-icon">👤</div>
     <div class="info-content">
       <div class="info-label-sm">Tên người nhận</div>
-      <div class="info-value">TRAN THE TRONG</div>
+      <div class="info-value">VU NGUYEN THANH DOANH</div>
     </div>
   </div>
   <div class="info-item">
@@ -129,8 +129,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#fff8f0;
 
   // Tạo QR bằng vietqr.io với thông tin VietinBank
   const BANK_ID = 'ICB'; // Mã VietinBank
-  const ACCOUNT_NO = '106879985605';
-  const ACCOUNT_NAME = 'TRAN THE TRONG';
+  const ACCOUNT_NO = '100879848408';
+  const ACCOUNT_NAME = 'VU NGUYEN THANH DOANH';
   const qrUrl = `https://img.vietqr.io/image/${BANK_ID}-${ACCOUNT_NO}-compact2.png?amount=${amount}&addInfo=${txCode}&accountName=${encodeURIComponent(ACCOUNT_NAME)}`;
 
   const qrImg = document.getElementById('qrImg');
